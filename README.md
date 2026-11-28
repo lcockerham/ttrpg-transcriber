@@ -5,6 +5,18 @@ GPU-accelerated transcription for TTRPG session recordings, using [faster-whispe
 Accepts any audio or video format supported by ffmpeg (`.m4a`, `.mp3`, `.wav`, `.ogg`, `.mov`, `.mkv`, etc.).
 Output is a timestamped `.txt` file next to the input file.
 
+## Goals
+
+This repo turns TTRPG session recordings into timestamped transcripts, and
+nothing more. It's a general tool that campaign projects include as a git
+submodule.
+
+- **Transcribe any recording** ffmpeg can read, on a GPU when there is one and
+  on the CPU otherwise.
+- **Stay game-agnostic.** No campaign notes or system-specific logic.
+- **Not here:** recaps, prep, or analysing transcripts. That belongs in the
+  project that uses them.
+
 ## Requirements
 
 - Python 3.10+
